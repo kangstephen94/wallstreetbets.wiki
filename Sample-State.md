@@ -1,7 +1,16 @@
 const sampleState = {
 
   entities: {
-
+    users: 
+       2:  {
+        id: 1,
+        firstName: "stephen",
+        lastName: "king",
+        email: "stevedaman@gmail.com",
+        buyingPower: 100000
+      }
+  }
+    
     portfolios: {
       2: {
         id: 2,
@@ -55,11 +64,8 @@ const sampleState = {
     tradeForm: ["Insufficient number of assets."],
   },
 
-  session: {
+  session: { 
         id: 1,
-        firstName: "stephen",
-        lastName: "king",
         email: "stevedaman@gmail.com",
-        buyingPower: 100000=
   }
 };
