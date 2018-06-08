@@ -40,7 +40,7 @@ const sampleState = {
       }
     },
 
-    searches: {
+    searchedAssets: {
        1: {
         ASSET OBJ
         } 
