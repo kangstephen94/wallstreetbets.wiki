@@ -40,6 +40,12 @@ const sampleState = {
       }
     },
 
+    searches: {
+       1: {
+        ASSET OBJ
+        } 
+    },
+
     assets: {
       1: {
         id: 1,
