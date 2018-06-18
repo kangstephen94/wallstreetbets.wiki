@@ -1,4 +1,3 @@
-
 ***
 # StocksWiki Component Hierarchy
 
